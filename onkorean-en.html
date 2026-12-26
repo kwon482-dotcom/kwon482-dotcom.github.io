@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RBBE9Q1YXW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RBBE9Q1YXW');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnKorean - Free Download on Google Play</title>
+  <meta name="description" content="Learn 10 practical Korean words a day in 3-day sprints. Native audio, K-drama phrases, and free AI reading & listening quizzes.">
+  <meta property="og:title" content="OnKorean - Free on Google Play">
+  <meta property="og:description" content="Daily 3-second Korean quizzes & 10 words a day · Free on Android">
+  <meta property="og:image" content="https://kwon482-dotcom.github.io/icons/on-korean.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kwon482-dotcom.github.io/onkorean-en.html">
+  <link rel="icon" type="image/png" href="icons/on-korean.png">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --card-border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --accent-glow: rgba(56, 189, 248, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.14), transparent 55%);
+      color: var(--text-main);
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px 32px;
+      line-height: 1.55;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 32px 24px 26px;
+      text-align: center;
+      box-shadow: 0 20px 45px -18px rgba(0, 0, 0, 0.65);
+    }
+
+    .app-icon {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 18px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: 0.2px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: #fff;
+      margin-bottom: 18px;
+    }
+
+    .features {
+      list-style: none;
+      text-align: left;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(51, 65, 85, 0.75);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .features li {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .features li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+      color: #fff;
+      font-size: 1.02rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 10px 24px -8px var(--accent-glow);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .cta-btn:active {
+      transform: scale(0.98);
+      filter: brightness(0.95);
+    }
+
+    .fallback-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .tip {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .ios-notice {
+      display: none;
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fcd34d;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .footer-link {
+      margin-top: 22px;
+      font-size: 0.85rem;
+    }
+
+    .footer-link a {
+      color: var(--text-muted);
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.45);
+      padding-bottom: 2px;
+    }
+
+    .footer-link a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="app-icon">
+      <img src="icons/on-korean.png" alt="OnKorean App Icon" loading="eager">
+    </div>
+    <span class="badge">Free on Android · Google Play</span>
+    <h1>OnKorean</h1>
+
+    <ul class="features">
+      <li>10 practical Korean words a day in 3-day sprints</li>
+      <li>Travel &amp; K-Drama phrases with native audio</li>
+      <li>Free AI 1-minute reading &amp; listening quizzes</li>
+    </ul>
+
+    <a id="cta-btn" class="cta-btn" href="https://play.google.com/store/apps/details?id=com.kwon.onkorean&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Donkorean_en">
+      ▶ Get it Free on Google Play
+    </a>
+
+    <a id="fallback-link" class="fallback-link" href="https://play.google.com/store/apps/details?id=com.kwon.onkorean&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Donkorean_en">
+      Tap here to open Web Store if it didn't launch
+    </a>
+
+    <p class="tip">If blocked in Instagram, tap ⋮ → Open in external browser</p>
+    <p id="ios-notice" class="ios-notice">Currently Android only (iOS version coming soon)</p>
+  </main>
+
+  <div class="footer-link">
+    <a href="https://kwon482-dotcom.github.io/">Explore more GyuC apps →</a>
+  </div>
+
+  <script>
+    (function () {
+      var webUrl = "https://play.google.com/store/apps/details?id=com.kwon.onkorean&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Donkorean_en";
+      var intentUrl = "intent://details?id=com.kwon.onkorean&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Donkorean_en#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.kwon.onkorean;end";
+
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+      var cta = document.getElementById("cta-btn");
+      var fallback = document.getElementById("fallback-link");
+
+      if (isAndroid) {
+        cta.setAttribute("href", intentUrl);
+      } else {
+        cta.setAttribute("href", webUrl);
+      }
+
+      function trackClick() {
+        if (typeof gtag === "function") {
+          gtag("event", "store_click", {
+            app: "onkorean",
+            channel: "instagram_en"
+          });
+        }
+      }
+
+      cta.addEventListener("click", trackClick);
+      fallback.addEventListener("click", trackClick);
+
+      if (isIOS) {
+        document.getElementById("ios-notice").style.display = "block";
+      }
+
+      if (isAndroid) {
+        var guardKey = "gyuc_redirect_onkorean_en";
+        var alreadyTried = false;
+        try {
+          alreadyTried = sessionStorage.getItem(guardKey) === "1";
+          if (!alreadyTried) sessionStorage.setItem(guardKey, "1");
+        } catch (e) {}
+
+        if (!alreadyTried) {
+          setTimeout(function () {
+            window.location.href = intentUrl;
+          }, 450);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
