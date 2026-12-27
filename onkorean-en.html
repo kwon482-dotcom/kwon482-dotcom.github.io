@@ -249,7 +249,8 @@
         if (typeof gtag === "function") {
           gtag("event", "store_click", {
             app: "onkorean",
-            channel: "instagram_en"
+            channel: "instagram_en",
+            transport_type: "beacon"
           });
         }
       }
@@ -271,6 +272,13 @@
 
         if (!alreadyTried) {
           setTimeout(function () {
+            if (typeof gtag === "function") {
+              gtag("event", "auto_redirect_attempt", {
+                app: "onkorean",
+                channel: "instagram_en",
+                transport_type: "beacon"
+              });
+            }
             window.location.href = intentUrl;
           }, 450);
         }

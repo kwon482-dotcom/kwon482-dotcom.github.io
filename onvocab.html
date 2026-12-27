@@ -249,7 +249,8 @@
         if (typeof gtag === "function") {
           gtag("event", "store_click", {
             app: "onvocab",
-            channel: "instagram_kr"
+            channel: "instagram_kr",
+            transport_type: "beacon"
           });
         }
       }
@@ -271,6 +272,13 @@
 
         if (!alreadyTried) {
           setTimeout(function () {
+            if (typeof gtag === "function") {
+              gtag("event", "auto_redirect_attempt", {
+                app: "onvocab",
+                channel: "instagram_kr",
+                transport_type: "beacon"
+              });
+            }
             window.location.href = intentUrl;
           }, 450);
         }
